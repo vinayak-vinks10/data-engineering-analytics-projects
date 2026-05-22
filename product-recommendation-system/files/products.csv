@@ -1,0 +1,271 @@
+product_id,product_name,brand,category,subcategory,description,price,rating,num_reviews
+1,Samsung Galaxy S23 Ultra,Samsung,Electronics,Smartphones,Flagship Samsung phone with 200MP camera built-in S Pen Snapdragon 8 Gen 2 processor 12GB RAM 5000mAh battery 45W fast charging and titanium frame build,124999,4.6,18420
+2,Samsung Galaxy S23,Samsung,Electronics,Smartphones,Flagship Android smartphone with Snapdragon 8 Gen 2 50MP triple camera 8GB RAM 128GB storage 3900mAh battery and premium glass build quality,74999,4.4,12840
+3,Samsung Galaxy S23 Plus,Samsung,Electronics,Smartphones,Large screen flagship with Snapdragon 8 Gen 2 50MP camera 4700mAh battery 45W charging 8GB RAM and stunning Dynamic AMOLED 2X display,94999,4.5,9230
+4,Samsung Galaxy A54,Samsung,Electronics,Smartphones,Mid range phone with 50MP OIS camera Super AMOLED display 5000mAh battery IP67 water resistance and Exynos 1380 processor,38999,4.3,8920
+5,Samsung Galaxy A34,Samsung,Electronics,Smartphones,Affordable mid range Samsung with 48MP camera Super AMOLED display 5000mAh battery 25W charging and clean OneUI experience,28999,4.1,11200
+6,Samsung Galaxy A14,Samsung,Electronics,Smartphones,Budget Samsung phone with 50MP camera 5000mAh battery 6.6 inch display Android 13 and good battery life for the price,13999,3.9,19800
+7,Samsung Galaxy M34,Samsung,Electronics,Smartphones,Long battery phone with 6000mAh battery 50MP camera Super AMOLED display Exynos 1280 processor and 25W fast charging,18999,4.1,14300
+8,Samsung Galaxy F54,Samsung,Electronics,Smartphones,Feature packed mid range phone with 108MP camera 6000mAh battery Super AMOLED display and Exynos 1380 chipset,27999,4.0,7600
+9,iPhone 15 Pro Max,Apple,Electronics,Smartphones,Top of the line Apple phone with A17 Pro chip titanium body 48MP triple camera USB 3 connectivity ProMotion display and Action button,159999,4.7,14200
+10,iPhone 15 Pro,Apple,Electronics,Smartphones,Pro Apple smartphone with A17 Pro chip titanium design 48MP main camera USB 3 port and ProMotion 120Hz display,134999,4.6,11800
+11,iPhone 15,Apple,Electronics,Smartphones,Standard iPhone 15 with A16 Bionic chip 48MP main camera Dynamic Island USB C port and excellent iOS performance,79999,4.5,9830
+12,iPhone 14,Apple,Electronics,Smartphones,Previous gen Apple phone with A15 Bionic chip excellent dual camera system Emergency SOS satellite and solid battery life,69999,4.4,21300
+13,iPhone 13,Apple,Electronics,Smartphones,Popular Apple phone with A15 Bionic chip dual 12MP camera system Ceramic Shield front and great battery life improvement over iPhone 12,59999,4.4,28400
+14,iPhone SE 3rd Gen,Apple,Electronics,Smartphones,Compact and affordable iPhone with A15 Bionic chip Touch ID 12MP camera and 5G support in a small 4.7 inch form factor,49999,4.2,16700
+15,Redmi Note 13 Pro Plus,Xiaomi,Electronics,Smartphones,Top Redmi Note with 200MP camera Dimensity 7200 Ultra 120W HyperCharge IP68 rating and curved AMOLED display,31999,4.3,13400
+16,Redmi Note 13 Pro,Xiaomi,Electronics,Smartphones,Mid range Redmi with 200MP camera AMOLED display 67W fast charging 5000mAh battery and Snapdragon 7s Gen 2,24999,4.2,15600
+17,Redmi Note 13,Xiaomi,Electronics,Smartphones,Affordable Note series with 108MP camera AMOLED display 33W charging Snapdragon 685 and slim design,16999,4.0,18900
+18,Redmi 12,Xiaomi,Electronics,Smartphones,Budget phone with 50MP camera 5000mAh battery 6.79 inch display MediaTek Helio G88 and 18W charging,12999,3.9,22400
+19,Redmi A2 Plus,Xiaomi,Electronics,Smartphones,Entry level Redmi phone with 8MP camera 5000mAh battery large display MediaTek Helio G36 and stock Android experience,7999,3.7,28000
+20,Realme 11 Pro Plus,Realme,Electronics,Smartphones,Curved display phone with 200MP camera Dimensity 7050 100W SuperVOOC charging and premium curved AMOLED design,27999,4.2,9800
+21,Realme 11 Pro,Realme,Electronics,Smartphones,Mid range phone with 100MP camera AMOLED display 67W charging Dimensity 7050 and stylish leather texture back,21999,4.0,11200
+22,Realme 11x,Realme,Electronics,Smartphones,Budget 5G phone with Dimensity 6100 Plus 50MP camera 5000mAh battery and 33W charging at affordable price,14999,3.9,13500
+23,OnePlus 11R,OnePlus,Electronics,Smartphones,Performance phone with Snapdragon 8 Plus Gen 1 50MP triple camera 100W SuperVOOC charging and smooth 120Hz AMOLED display,39999,4.4,8700
+24,OnePlus Nord CE3,OnePlus,Electronics,Smartphones,Smooth performance mid ranger with Snapdragon 782G 50MP camera 80W SuperVOOC charging clean OxygenOS and good display,26999,4.3,7400
+25,OnePlus Nord CE3 Lite,OnePlus,Electronics,Smartphones,Affordable OnePlus with Snapdragon 695 108MP camera 67W charging 5000mAh battery and clean OxygenOS software,19999,4.0,9800
+26,iQOO 11,Vivo,Electronics,Smartphones,Gaming flagship with Snapdragon 8 Gen 2 50MP V1 Plus chip 120W FlashCharge 4700mAh battery and 144Hz E6 AMOLED display,59999,4.5,6200
+27,iQOO Neo 7 Pro,Vivo,Electronics,Smartphones,Performance mid range phone with Snapdragon 8 Plus Gen 1 50MP camera 120W charging and excellent gaming performance,34999,4.3,7800
+28,iQOO Z7 Pro,Vivo,Electronics,Smartphones,Gaming focused phone with Dimensity 7200 64MP camera 66W charging AMOLED display and good sustained performance,24999,4.2,9200
+29,Vivo V29,Vivo,Electronics,Smartphones,Slim stylish phone with 50MP OIS camera 3D curved AMOLED display Dimensity 8200 80W FlashCharge and premium design,35999,4.1,6800
+30,Vivo Y100,Vivo,Electronics,Smartphones,Slim budget phone with 64MP camera 4500mAh battery 44W charging clean FunTouch OS and premium looking design,22999,3.9,8400
+31,POCO X5 Pro,Xiaomi,Electronics,Smartphones,Performance budget phone with Snapdragon 778G 108MP camera AMOLED display 67W charging and very competitive pricing,22999,4.1,12300
+32,POCO M6 Pro,Xiaomi,Electronics,Smartphones,Budget performer with Helio G99 64MP camera 67W charging AMOLED display and good gaming performance for price,18999,4.0,10800
+33,POCO C65,Xiaomi,Electronics,Smartphones,Entry level POCO with Helio G85 50MP camera 5000mAh battery large 6.74 inch display and affordable pricing,9999,3.8,15600
+34,Motorola Edge 40,Motorola,Electronics,Smartphones,Slim design flagship with Dimensity 8020 50MP camera IP68 rating 144Hz pOLED display and near stock Android,24999,4.0,7200
+35,Motorola G84,Motorola,Electronics,Smartphones,Affordable Moto with Snapdragon 695 50MP OIS camera pOLED display 5000mAh battery and clean near stock Android,19999,4.1,8900
+36,Motorola G54,Motorola,Electronics,Smartphones,Budget 5G phone with Dimensity 7020 50MP camera 6000mAh battery and clean stock Android experience at low price,15999,4.0,11400
+37,Nothing Phone 2,Nothing,Electronics,Smartphones,Unique design Android phone with Glyph Interface Snapdragon 8 Plus Gen 1 50MP camera clean Nothing OS and distinctive transparent design,44999,4.3,5800
+38,Nothing Phone 1,Nothing,Electronics,Smartphones,Original Glyph phone with Snapdragon 778G Plus 50MP dual camera clean Nothing OS and unique light up back panel,29999,4.1,8400
+39,Google Pixel 7a,Google,Electronics,Smartphones,Google AI camera phone with Tensor G2 chip 64MP camera best in class computational photography 90Hz OLED display and 5 years updates,44999,4.4,6700
+40,Google Pixel 6a,Google,Electronics,Smartphones,Previous Google phone with Tensor G1 chip excellent camera AI features OLED display and guaranteed software updates,29999,4.2,9200
+41,Apple MacBook Air M2,Apple,Electronics,Laptops,Premium ultrabook with Apple M2 chip 8GB RAM 256GB SSD 13.6 inch Liquid Retina display fanless design and 18 hour battery life,114900,4.7,8400
+42,Apple MacBook Pro 14 M3,Apple,Electronics,Laptops,Professional laptop with Apple M3 Pro chip 18GB RAM 512GB SSD 14.2 inch Liquid Retina XDR display and incredible performance,199900,4.8,3200
+43,Apple MacBook Air M1,Apple,Electronics,Laptops,Older but powerful MacBook with Apple M1 chip 8GB RAM 256GB SSD fanless design excellent battery and great for students,92900,4.6,14200
+44,Dell XPS 13,Dell,Electronics,Laptops,Premium Windows ultrabook with Intel Core i7 13th gen 16GB RAM 512GB SSD 13.4 inch OLED display and compact lightweight build,129990,4.5,4200
+45,Dell Inspiron 15,Dell,Electronics,Laptops,Reliable student laptop with Intel Core i5 13th gen 8GB RAM 512GB SSD FullHD display and good build quality for everyday use,62990,4.2,11800
+46,Dell Inspiron 14,Dell,Electronics,Laptops,Compact student laptop with Intel Core i5 12th gen 8GB RAM 512GB SSD 14 inch FHD display and decent battery life,52990,4.1,13400
+47,HP Spectre x360,HP,Electronics,Laptops,Premium convertible laptop with Intel Core i7 16GB RAM 512GB SSD 13.5 inch OLED touch display and 2 in 1 form factor,139990,4.5,3800
+48,HP Envy x360,HP,Electronics,Laptops,Mid range convertible with AMD Ryzen 5 7530U 8GB RAM 512GB SSD 15.6 inch FHD touch display and good battery,74990,4.3,6200
+49,HP Pavilion 15,HP,Electronics,Laptops,Budget friendly student laptop with AMD Ryzen 5 8GB RAM 512GB SSD 15.6 inch FHD display and comfortable keyboard,49990,4.0,18600
+50,HP 15s Ryzen 5,HP,Electronics,Laptops,Affordable HP laptop with AMD Ryzen 5 7520U 8GB RAM 512GB SSD FullHD display and good performance for students,44990,4.1,21300
+51,Lenovo ThinkPad X1 Carbon,Lenovo,Electronics,Laptops,Business ultrabook with Intel Core i7 16GB RAM 512GB SSD 14 inch IPS display MIL-SPEC durability and excellent keyboard,134990,4.6,2900
+52,Lenovo IdeaPad Slim 5,Lenovo,Electronics,Laptops,Slim student laptop with AMD Ryzen 5 7530U 16GB RAM 512GB SSD 15.6 inch OLED display and good value for money,57990,4.3,9800
+53,Lenovo IdeaPad Slim 3,Lenovo,Electronics,Laptops,Budget Lenovo with AMD Ryzen 5 7520U 8GB RAM 512GB SSD 15.6 inch FHD display and affordable price for students,38990,4.0,24600
+54,Lenovo LOQ,Lenovo,Electronics,Laptops,Gaming laptop with Intel Core i5 12th gen NVIDIA RTX 3050 8GB RAM 512GB SSD and 144Hz FHD display at budget gaming price,64990,4.2,7200
+55,Asus VivoBook 15,Asus,Electronics,Laptops,Colorful student laptop with AMD Ryzen 5 8GB RAM 512GB SSD 15.6 inch FHD display and lightweight portable design,42990,4.0,16800
+56,Asus VivoBook 16X,Asus,Electronics,Laptops,Large screen laptop with AMD Ryzen 5 16GB RAM 512GB SSD 16 inch WUXGA display and ASUS Intelligent Performance Technology,52990,4.1,9400
+57,Asus TUF Gaming F15,Asus,Electronics,Laptops,Budget gaming laptop with Intel Core i5 12th gen NVIDIA RTX 3050 8GB RAM 512GB SSD and 144Hz FHD display,65990,4.3,8200
+58,Asus ROG Strix G15,Asus,Electronics,Laptops,Gaming laptop with AMD Ryzen 9 NVIDIA RTX 4060 16GB RAM 1TB SSD 165Hz QHD display and ROG cooling system,104990,4.5,4100
+59,Acer Aspire 5,Acer,Electronics,Laptops,Versatile budget laptop with AMD Ryzen 5 8GB RAM 512GB SSD 15.6 inch FHD display and solid everyday performance,44990,3.9,19200
+60,Acer Swift Go 14,Acer,Electronics,Laptops,Premium ultrabook with AMD Ryzen 5 7530U 16GB RAM 512GB SSD 14 inch 2.8K OLED display and slim lightweight design,59990,4.3,6800
+61,MSI Thin GF63,MSI,Electronics,Laptops,Thin gaming laptop with Intel Core i5 12th gen NVIDIA RTX 4050 8GB RAM 512GB SSD and 144Hz FHD IPS display,68990,4.2,5200
+62,MSI Prestige 14,MSI,Electronics,Laptops,Creator laptop with Intel Core i7 16GB RAM 1TB SSD 14 inch 2.8K OLED touch display and NVIDIA RTX 4060,94990,4.4,2800
+63,Xiaomi Notebook Pro 120G,Xiaomi,Electronics,Laptops,Slim laptop with Intel Core i5 12th gen 16GB RAM 512GB SSD 12.4 inch 2.5K display and compact lightweight design,54990,4.1,4600
+64,Honor MagicBook X 15,Honor,Electronics,Laptops,Budget laptop with Intel Core i5 12th gen 8GB RAM 512GB SSD 15.6 inch FHD IPS display and fingerprint power button,42990,3.9,7800
+65,Infinix INBook X2,Infinix,Electronics,Laptops,Very affordable laptop with Intel Core i3 8GB RAM 256GB SSD 15.6 inch FHD display and good basic performance,28990,3.7,9200
+66,Realme Book Prime,Realme,Electronics,Laptops,Slim laptop with Intel Core i5 12th gen 8GB RAM 512GB SSD 14 inch 2K IPS display and fast charging support,44990,4.0,5400
+67,HP Victus 15,HP,Electronics,Laptops,Entry gaming laptop with Intel Core i5 12th gen NVIDIA RTX 3050 8GB RAM 512GB SSD and 144Hz FHD display,62990,4.1,8800
+68,Dell G15,Dell,Electronics,Laptops,Gaming laptop with Intel Core i5 12th gen NVIDIA RTX 3050 8GB RAM 512GB SSD 120Hz FHD display and good thermal performance,61990,4.0,7600
+69,Lenovo Legion 5,Lenovo,Electronics,Laptops,Performance gaming laptop with AMD Ryzen 7 NVIDIA RTX 4060 16GB RAM 512GB SSD 165Hz FHD display and Legion Coldfront cooling,89990,4.5,5600
+70,Apple MacBook Pro 13 M2,Apple,Electronics,Laptops,Compact pro laptop with Apple M2 chip 8GB RAM 256GB SSD 13.3 inch Retina display and excellent build quality,129900,4.6,6200
+71,Sony WH-1000XM5,Sony,Electronics,Audio,Premium wireless headphones with industry leading noise cancellation 30 hour battery multipoint connection and crystal clear call quality,29990,4.7,9800
+72,Sony WH-1000XM4,Sony,Electronics,Audio,Previous flagship Sony headphones with excellent noise cancellation 30 hour battery wearing detection and multipoint Bluetooth,24990,4.6,18400
+73,Sony WF-1000XM5,Sony,Electronics,Audio,Premium true wireless earbuds with best in class noise cancellation 8 hour battery LDAC support and IPX4 water resistance,19990,4.6,7200
+74,Bose QuietComfort 45,Bose,Electronics,Audio,Premium noise cancelling headphones with legendary Bose sound 24 hour battery comfortable fit and simple reliable controls,29990,4.5,8400
+75,Bose QuietComfort Earbuds 2,Bose,Electronics,Audio,Premium TWS earbuds with CustomTune sound calibration best in class ANC 6 hour battery and comfortable secure fit,24990,4.5,4600
+76,Apple AirPods Pro 2nd Gen,Apple,Electronics,Audio,Apple premium earbuds with H2 chip adaptive transparency active noise cancellation 6 hour battery and seamless Apple ecosystem,24900,4.6,14200
+77,Apple AirPods 3rd Gen,Apple,Electronics,Audio,Standard Apple earbuds with spatial audio adaptive EQ 6 hour battery Lightning charging case and IPX4 water resistance,19900,4.4,11800
+78,Samsung Galaxy Buds 2 Pro,Samsung,Electronics,Audio,Samsung flagship earbuds with intelligent ANC 360 degree audio 5 hour battery IPX7 and seamless Galaxy device integration,12999,4.3,8200
+79,JBL Tour One M2,JBL,Electronics,Audio,Over ear headphones with 4 mic adaptive noise cancelling 30 hour battery premium sound and smart ambient aware mode,22999,4.4,4200
+80,JBL Tune 770NC,JBL,Electronics,Audio,Affordable noise cancelling headphones with 70 hour battery adaptive ANC fast charging and comfortable lightweight over ear design,7999,4.2,12800
+81,JBL Tune 230NC,JBL,Electronics,Audio,Budget noise cancelling TWS earbuds with 4 microphones 40 hour total battery IPX4 and JBL Pure Bass Sound,4999,4.0,16400
+82,boAt Rockerz 550,boAt,Electronics,Audio,Popular Indian wireless headphones with 20 hour battery 40mm drivers foldable design and deep bass sound signature,1799,4.0,48000
+83,boAt Airdopes 141,boAt,Electronics,Audio,Budget TWS earbuds with good bass IPX4 water resistance 42 hour total battery and instant auto connect feature,1299,3.9,62000
+84,boAt Airdopes 441,boAt,Electronics,Audio,Wireless earbuds with 6 hour playtime 20 hour case charging 8mm drivers and touch controls for music and calls,1799,3.9,38000
+85,Noise Buds VS104,Noise,Electronics,Audio,Budget earbuds with 30dB ANC 50 hour battery 12mm drivers low latency gaming mode and IPX5 water resistance,1799,3.8,29000
+86,Noise ColorFit Icon 2,Noise,Electronics,Audio,Affordable TWS earbuds with 10mm drivers environmental noise cancellation 32 hour battery and fast charging support,1499,3.8,22000
+87,Jabra Elite 4,Jabra,Electronics,Audio,Work focused earbuds with ANC 4 microphone call quality 5.5 hour battery comfortable fit and multipoint connection,7999,4.3,6800
+88,Sennheiser CX 206,Sennheiser,Electronics,Audio,Wired in ear headphones with dynamic 10mm drivers ergonomic in ear fit good sound isolation and tangle resistant cable,2490,4.2,14200
+89,JBL Charge 5,JBL,Electronics,Audio,Portable waterproof Bluetooth speaker with powerful bass IP67 rating 20 hour battery power bank feature and PartyBoost,14999,4.5,9800
+90,JBL Flip 6,JBL,Electronics,Audio,Compact waterproof Bluetooth speaker with punchy bass IP67 rating 12 hour battery and richer more powerful sound,11999,4.4,12400
+91,Sony SRS-XB33,Sony,Electronics,Audio,Portable speaker with Extra Bass IP67 rating 24 hour battery built in lighting effects speakerphone and party connect,11990,4.3,7200
+92,Marshall Emberton II,Marshall,Electronics,Audio,Premium portable speaker with iconic Marshall design 30 hour battery IP67 rating 360 degree sound and True Stereophonic,12999,4.5,5400
+93,Bose SoundLink Flex,Bose,Electronics,Audio,Rugged portable speaker with PositionIQ technology IP67 rating 12 hour battery impressive sound for its compact size,11990,4.5,6800
+94,Mivi Fort S24,Mivi,Electronics,Audio,Budget portable speaker with 24W output 12 hour battery IPX5 water resistance TWS pairing and good value for money,2499,3.9,18000
+95,Portronics Dash 7,Portronics,Electronics,Audio,Affordable wireless speaker with 10W output built in FM radio USB playback 8 hour battery and simple compact design,1499,3.7,22000
+96,Sony Alpha A7 IV,Sony,Electronics,Cameras,Full frame mirrorless camera with 33MP sensor 4K60fps video 10fps burst shooting real time tracking and dual SD card slots,214990,4.8,2400
+97,Sony Alpha A7C II,Sony,Electronics,Cameras,Compact full frame mirrorless with 33MP sensor 4K60fps 10fps burst AI autofocus and excellent video features in slim body,194990,4.7,1800
+98,Canon EOS R50,Canon,Electronics,Cameras,Entry mirrorless camera with 24MP APS-C sensor 4K video dual pixel AF content creator features and compact lightweight body,64990,4.5,4200
+99,Canon EOS R10,Canon,Electronics,Cameras,APS-C mirrorless camera with 24MP sensor 4K video 23fps burst shooting subject tracking AF and enthusiast level features,72990,4.5,3400
+100,Nikon Z30,Nikon,Electronics,Cameras,Content creator focused mirrorless with 20MP APS-C sensor 4K video eye tracking AF 11fps burst and vlog friendly flip screen,62990,4.4,2800
+101,Fujifilm X-T30 II,Fujifilm,Electronics,Cameras,Retro styled APS-C mirrorless with 26MP sensor Fujifilm film simulations 4K30fps video advanced autofocus and enthusiast features,82990,4.6,2100
+102,GoPro Hero 12 Black,GoPro,Electronics,Cameras,Action camera with 5.3K video HyperSmooth 6.0 stabilization 27MP photos Max Lens Mod 2.0 compatibility and waterproof to 10m,42990,4.5,5600
+103,DJI Osmo Action 4,DJI,Electronics,Cameras,Action camera with 4K120fps video excellent stabilization 10m waterproof without case dual front back screens and good low light,32990,4.4,3800
+104,Canon PowerShot V10,Canon,Electronics,Cameras,Vlog camera with fixed 4K lens built in ND filter foldable compact design stereo mic and easy to use vlog features,39990,4.3,2200
+105,Sony ZV-1 II,Sony,Electronics,Cameras,Creator compact camera with 18-50mm wide zoom 4K video bokeh mode background defocus and excellent microphone for vlogging,59990,4.4,2800
+106,Canon EOS 1500D,Canon,Electronics,Cameras,Entry level DSLR with 24MP APS-C sensor dual pixel AF 9 point AF system Full HD video built in WiFi and guide mode for beginners,34990,4.3,18400
+107,Nikon D3500,Nikon,Electronics,Cameras,Beginner DSLR with 24MP APS-C sensor Guide Mode easy to understand interface excellent battery 1500 shots and Full HD video,34990,4.4,14200
+108,Canon EOS 200D II,Canon,Electronics,Cameras,Compact DSLR with 24MP sensor dual pixel AF 4K video vari angle touchscreen and lightest Canon DSLR body available,56990,4.4,8400
+109,DJI Mini 4 Pro,DJI,Electronics,Cameras,Compact drone with 4K60fps camera omnidirectional obstacle sensing 34 min flight time ActiveTrack 360 and vertical shooting mode,74990,4.7,3200
+110,DJI Mini 3,DJI,Electronics,Cameras,Lightweight beginner drone under 249g 4K30fps camera 38 min flight time vertical shooting and intelligent flight modes,52990,4.5,4800
+111,Instax Mini 12,Fujifilm,Electronics,Cameras,Instant film camera with automatic exposure paralax correction selfie mode close up lens and available in 5 pastel colors,8990,4.4,12800
+112,Instax Mini 40,Fujifilm,Electronics,Cameras,Classic styled instant camera with automatic exposure selfie mode vintage look and compatible with Instax Mini film packs,9990,4.3,9400
+113,Polaroid Now Plus,Polaroid,Electronics,Cameras,Advanced instant camera with 5 lens filters double exposure self timer manual mode and compatible with i-Type film,13990,4.2,4600
+114,Sony Alpha ZV-E10,Sony,Electronics,Cameras,Vlog mirrorless camera with 24MP APS-C sensor 4K video background defocus product showcase mode and detachable lens,46990,4.5,5800
+115,Olympus TG-6,Olympus,Electronics,Cameras,Tough waterproof camera with 12MP sensor waterproof to 15m shockproof to 2.1m macro mode 4K video and RAW shooting,34990,4.4,3200
+116,Apple iPad Air 5th Gen,Apple,Electronics,Tablets,Premium iPad with M1 chip 10.9 inch Liquid Retina display USB C Apple Pencil 2 support Touch ID and all day battery,59900,4.7,6200
+117,Apple iPad 10th Gen,Apple,Electronics,Tablets,Latest standard iPad with A14 Bionic chip 10.9 inch Liquid Retina display USB C 5G support and redesigned modern look,44900,4.5,8400
+118,Apple iPad Mini 6,Apple,Electronics,Tablets,Compact premium iPad with A15 Bionic 8.3 inch Liquid Retina display USB C Apple Pencil 2 support and 5G connectivity,54900,4.6,4800
+119,Samsung Galaxy Tab S9,Samsung,Electronics,Tablets,Android flagship tablet with Snapdragon 8 Gen 2 11 inch Dynamic AMOLED 2X display IP68 rating S Pen included and DeX mode,72999,4.6,3800
+120,Samsung Galaxy Tab S9 FE,Samsung,Electronics,Tablets,Affordable Samsung tab with Exynos 1380 10.9 inch TFT LCD S Pen included IP68 rating and good performance for price,44999,4.2,5600
+121,Samsung Galaxy Tab A8,Samsung,Electronics,Tablets,Budget Android tablet with Unisoc T618 10.5 inch TFT display 7040mAh battery expandable storage and clean OneUI interface,21999,3.9,14200
+122,Lenovo Tab P11 Pro Gen 2,Lenovo,Electronics,Tablets,Premium Android tablet with Snapdragon 870 11.2 inch OLED display keyboard pack support 8600mAh battery and productivity features,36999,4.2,3200
+123,Realme Pad 2,Realme,Electronics,Tablets,Budget tablet with Helio G99 11.5 inch 120Hz LCD display 8360mAh battery 33W charging Dolby Atmos speakers and stylus support,20999,4.0,6800
+124,Logitech MX Master 3S,Logitech,Electronics,Accessories,Premium wireless mouse with 8K DPI sensor MagSpeed scroll wheel 70 day battery USB C charging and multi device pairing,9999,4.7,8400
+125,Logitech MX Keys,Logitech,Electronics,Accessories,Premium wireless keyboard with smart illumination comfortable keys multi device pairing USB C charging and long battery life,11999,4.6,6200
+126,Logitech M705,Logitech,Electronics,Accessories,Wireless marathon mouse with 3 year battery life precise tracking comfortable shape USB receiver and multi device support,3499,4.4,12800
+127,Corsair K55 RGB Pro,Corsair,Electronics,Accessories,Gaming keyboard with RGB lighting dedicated macro keys media controls IP42 spill resistance and quiet membrane switches,5999,4.2,7400
+128,Razer DeathAdder V3,Razer,Electronics,Accessories,Professional gaming mouse with Focus Pro 30K optical sensor 90 hour battery ergonomic design and ultra lightweight build,7999,4.6,4800
+129,HP Z3700,HP,Electronics,Accessories,Compact wireless mouse with slim design 1600 DPI sensor 16 month battery USB receiver and compatible with Windows Mac,1299,4.1,28000
+130,Dell KB216,Dell,Electronics,Accessories,Wired USB keyboard with comfortable membrane keys multimedia shortcut keys quiet typing and plug and play no driver needed,899,4.0,34000
+131,Anker 65W GaN Charger,Anker,Electronics,Accessories,Compact GaN wall charger with 2 USB C ports 65W total output fast charging foldable plug and wide device compatibility,2999,4.5,9800
+132,Belkin 10000mAh Power Bank,Belkin,Electronics,Accessories,Reliable power bank with 10000mAh capacity dual USB output USB C input LED indicator and slim pocket friendly design,2499,4.3,12400
+133,Anker 20000mAh Power Bank,Anker,Electronics,Accessories,Large capacity power bank with 20000mAh 22.5W fast charging dual output LED display and can charge laptop phone tablet,4999,4.4,8200
+134,Portronics Mport 7C,Portronics,Electronics,Accessories,USB C hub with 7 ports including HDMI 4K USB 3.0 SD card reader USB C PD and compact plug and play design,1999,4.1,16000
+135,AmazonBasics Monitor Stand,AmazonBasics,Electronics,Accessories,Adjustable monitor riser with storage shelf sturdy platform cable management slots and fits most monitors up to 27 inch,1499,4.0,18000
+136,Levi's 511 Slim Jeans,Levis,Clothing,Men,Classic slim fit jeans with mid rise waist stretch denim fabric zip fly button closure and timeless indigo blue wash,3499,4.4,22000
+137,Levi's 501 Original Jeans,Levis,Clothing,Men,Iconic straight fit jeans with button fly non stretch denim classic five pocket styling and authentic Levi's heritage,3999,4.3,18000
+138,Wrangler Regular Fit Jeans,Wrangler,Clothing,Men,Durable regular fit jeans with comfortable mid rise rigid denim fabric classic five pockets and relaxed straight leg,1999,4.1,14000
+139,Jack and Jones Slim Jeans,Jack Jones,Clothing,Men,Slim fit dark blue jeans with slight stretch fabric low rise waist ankle length and stylish slim tapered leg,2499,4.2,16000
+140,Allen Solly Slim Chinos,Allen Solly,Clothing,Men,Smart casual slim fit chinos in khaki with flat front stretch fabric side pockets and suitable for office casual wear,1799,4.2,18000
+141,Peter England Formal Trousers,Peter England,Clothing,Men,Office formal trousers with slim fit flat front light stretch fabric crease resistant and available in black grey navy,1499,4.1,21000
+142,UCB Polo T-Shirt,United Colors of Benetton,Clothing,Men,Classic polo shirt with collar button placket ribbed cuffs regular fit and available in solid pastel shades,1299,4.1,28000
+143,Tommy Hilfiger Polo,Tommy Hilfiger,Clothing,Men,Premium polo shirt with embroidered Tommy logo pique cotton fabric slim fit and signature flag branding on chest,3499,4.4,12000
+144,H&M Regular Fit T-Shirt,H&M,Clothing,Men,Soft jersey cotton t-shirt with crew neck regular fit and available in many basic and seasonal colors,499,4.0,42000
+145,Roadster Oversized T-Shirt,Roadster,Clothing,Men,Trendy oversized tee with dropped shoulders graphic or solid print crew neck and relaxed street style fit,699,3.9,32000
+146,US Polo Assn Oxford Shirt,US Polo Assn,Clothing,Men,Casual button down shirt with Oxford weave fabric chest pocket regular fit and suitable for smart casual occasions,1499,4.2,16000
+147,Van Heusen Formal Shirt,Van Heusen,Clothing,Men,Wrinkle free formal shirt with slim fit easy iron fabric solid color and suitable for office and business wear,1299,4.2,24000
+148,Arrow Corporate Shirt,Arrow,Clothing,Men,Premium formal shirt with Easycare finish tailored fit spread collar and available in whites blues and pin stripes,1799,4.3,14000
+149,Adidas Tiro Track Pants,Adidas,Clothing,Men,Classic football track pants with slim tapered fit elastic waist zip pockets moisture wicking fabric and Adidas stripe,1999,4.3,28000
+150,Nike Dri-FIT Track Pants,Nike,Clothing,Men,Sports track pants with Dri-FIT technology elastic waistband zip pockets tapered fit and lightweight breathable fabric,2499,4.4,18000
+151,Puma Evostripe Track Pants,Puma,Clothing,Men,Jogger style track pants with elastic cuffs slim fit deep side pockets and clean minimal Puma branding,1499,4.1,22000
+152,H&M Hoodie,H&M,Clothing,Men,Soft fleece hoodie with kangaroo pocket drawstring hood ribbed cuffs loose relaxed fit and casual streetwear vibe,1299,4.0,36000
+153,Bewakoof Graphic Sweatshirt,Bewakoof,Clothing,Men,Fun graphic print sweatshirt with crew neck ribbed cuffs warm fleece inside and unique quirky Indian pop culture prints,999,3.8,24000
+154,Nike Air Max 270,Nike,Clothing,Men,Iconic lifestyle sneakers with large 270 degree air unit Max Air cushioning breathable mesh upper and bold retro design,8995,4.5,14000
+155,Adidas Ultraboost 22,Adidas,Clothing,Men,Premium running shoes with Boost midsole Primeknit plus upper Torsion System and responsive cushioning for long runs,12995,4.5,8400
+156,Puma Softride Premier,Puma,Clothing,Men,Comfortable running shoes with SoftRide foam midsole breathable mesh upper lightweight design and good daily training fit,4999,4.1,12000
+157,Skechers Go Walk 6,Skechers,Clothing,Men,Comfortable walking shoes with Air-Cooled Goga Mat insole lightweight mesh upper slip on design and extra comfort sole,4499,4.3,18000
+158,Bata Power Casuals,Bata,Clothing,Men,Everyday casual shoes with rubber sole cushioned insole lace up design and good durability at affordable price,1499,4.0,22000
+159,Red Chief Leather Formal,Red Chief,Clothing,Men,Genuine leather formal shoes with derby design leather sole cushioned insole goodyear welt construction and professional look,2999,4.2,12000
+160,W for Woman Kurti,W,Clothing,Women,Printed A-line kurti with round neck three quarter sleeves cotton blend fabric and beautiful ethnic digital print patterns,799,4.2,28000
+161,Biba Anarkali Kurti,Biba,Clothing,Women,Traditional Anarkali style kurti with flared silhouette printed fabric three quarter sleeves and dupatta included,1499,4.3,16000
+162,Global Desi Kurta Set,Global Desi,Clothing,Women,Boho ethnic kurta set with palazzos printed fabric mixed media details and comfortable everyday ethnic wear,1999,4.1,14000
+163,Rangmanch by Pantaloons Saree,Rangmanch,Clothing,Women,Beautiful printed saree with blouse piece poly georgette fabric digital print and suitable for festivals and occasions,1299,4.0,18000
+164,Libas Straight Kurti,Libas,Clothing,Women,Comfortable straight fit kurti with subtle print cotton fabric regular length and suitable for daily office or casual wear,699,4.0,24000
+165,H&M Women Jeans,H&M,Clothing,Women,Slim fit high waist jeans with stretch denim ankle length clean blue wash and comfortable fit for everyday use,1999,4.1,22000
+166,Mango High Rise Jeans,Mango,Clothing,Women,Premium high rise straight jeans with dark indigo wash slight stretch zip fly clean minimal look and stylish cut,3999,4.3,8400
+167,Levi's 311 Shaping Skinny,Levis,Clothing,Women,Shaping skinny jeans with higher rise waist sculpting technology stretch fabric slim fit from hip to ankle,3499,4.3,14000
+168,Zara Basic T-Shirt,Zara,Clothing,Women,Simple fitted t-shirt with V neck soft jersey cotton fabric slim fit and available in essential seasonal color palette,899,4.0,18000
+169,AND Women Blazer,AND,Clothing,Women,Smart casual blazer with notched lapel single button closure slim fit lining and suitable for office and formal occasions,2499,4.2,8400
+170,Nike Women Tee,Nike,Clothing,Women,Sportswear cotton t-shirt with slim fit Futura logo print crew neck and comfortable relaxed everyday active lifestyle fit,1499,4.2,16000
+171,Adidas Women Track Jacket,Adidas,Clothing,Women,Classic three stripe track jacket with zip front ribbed cuffs recycled polyester fabric and timeless sports casual look,2999,4.3,12000
+172,Bata Women Flats,Bata,Clothing,Women,Comfortable ballet flats with cushioned insole faux leather upper slip on design and suitable for daily office wear,999,4.0,24000
+173,Steve Madden Heels,Steve Madden,Clothing,Women,Trendy block heel shoes with ankle strap pointed toe sturdy heel and available in classic nude and black shades,3999,4.2,7200
+174,Nike Women Air Max,Nike,Clothing,Women,Women specific Air Max sneakers with Air cushioning breathable mesh upper padded collar and stylish colorways,7995,4.5,9800
+175,Catwalk Wedge Sandals,Catwalk,Clothing,Women,Stylish wedge sandals with ankle strap comfortable platform wedge and available in multiple colorways for casual occasion,1799,4.0,14000
+176,FabIndia Cotton Anarkali,FabIndia,Clothing,Women,Handcrafted ethnic Anarkali with pure cotton fabric natural dyes delicate print and traditional artisan craftsmanship,2999,4.4,6800
+177,Aurelia Printed Kurta,Aurelia,Clothing,Women,Comfortable A-line kurta with soft cotton fabric pastel print three quarter sleeves and easy everyday ethnic wear,899,4.1,22000
+178,Highlander Women Hoodie,Highlander,Clothing,Women,Soft fleece oversized hoodie with kangaroo pocket ribbed cuffs dropped shoulders and cozy casual winter wear,1299,4.0,18000
+179,Jaipur Kurti Block Print,Jaipur Kurti,Clothing,Women,Authentic block print kurta with pure cotton fabric traditional Jaipur printing technique and beautiful floral pattern,1199,4.3,12000
+180,Clovia Women Sports Bra,Clovia,Clothing,Women,High support sports bra with padded cups racerback design moisture wicking fabric and suitable for low to medium impact workouts,799,4.1,28000
+181,Fruit of the Loom Women Tee,Fruit of the Loom,Clothing,Women,Basic comfort t-shirt with 100 percent cotton soft fabric relaxed fit and available in essential everyday color options,499,3.9,32000
+182,Marks Spencer Women Blouse,Marks Spencer,Clothing,Women,Elegant office blouse with subtle print pussy bow neck polyester blend fabric slim fit and suitable for smart dressing,1999,4.2,8000
+183,Liberty Women Sneakers,Liberty,Clothing,Women,Comfortable casual sneakers with leather upper cushioned insole lace up closure and versatile everyday wearable design,1499,4.0,14000
+184,Hush Puppies Women Loafers,Hush Puppies,Clothing,Women,Premium leather loafers with cushioned insole slip on comfort flexible outsole and polished look for office or casual,2999,4.3,6400
+185,Prestige Iris 750W Mixer,Prestige,Home,Kitchen Appliances,750W mixer grinder with 3 stainless steel jars motor protection switch powerful motor and 5 year motor warranty,2799,4.3,24000
+186,Bajaj Majesty 500W Mixer,Bajaj,Home,Kitchen Appliances,Affordable 500W mixer grinder with 3 jars ABS body overload protection and reliable Bajaj performance,1899,4.1,28000
+187,Philips HL7756 750W,Philips,Home,Kitchen Appliances,Mixer grinder with turbo cleaning function 3 jars 750W motor snap lock system and 2 year warranty,2499,4.2,18000
+188,Bajaj Rex 600W,Bajaj,Home,Kitchen Appliances,Compact mixer grinder with 600W motor 3 jars stainless steel blades and 5 year warranty for basic kitchen grinding,1599,4.0,22000
+189,Philips HD9252 Air Fryer,Philips,Home,Kitchen Appliances,4.1 litre air fryer with digital touchscreen rapid air technology preset programs and 90 percent less fat cooking,8999,4.5,16000
+190,Tefal Easy Fry Deluxe,Tefal,Home,Kitchen Appliances,Digital air fryer with 4.2 litre capacity 8 preset programs timer function and cool touch handle for safe use,7499,4.3,12000
+191,Instant Pot Duo 7 in 1,Instant Pot,Home,Kitchen Appliances,Multi use pressure cooker with 7 functions 5.7 litre capacity 13 one touch smart programs delay start and easy to clean,7999,4.5,9800
+192,Prestige Electric Cooker,Prestige,Home,Kitchen Appliances,Electric pressure cooker with 5 litre capacity auto lid locking safety lid steam release and delay cook timer,3499,4.1,14000
+193,Morphy Richards OTG 60L,Morphy Richards,Home,Kitchen Appliances,Oven toaster griller with 60 litre capacity 6 heating modes rotisserie function motorised rotisserie and 2000W power,7999,4.3,8400
+194,Usha Bake N Grill 35L,Usha,Home,Kitchen Appliances,OTG oven with 35 litre capacity 5 heating functions convection mode motorised rotisserie 1600W and temperature control,4999,4.2,11000
+195,Pigeon Favourite Gas Stove,Pigeon,Home,Kitchen Appliances,2 burner gas stove with brass burners spill proof pan support manual ignition toughened glass top and ISI mark,2499,4.3,32000
+196,Elica 3 Burner Gas Stove,Elica,Home,Kitchen Appliances,3 burner glass top gas stove with auto ignition heavy duty pan support spill proof design and 2 year warranty,3999,4.2,18000
+197,Prestige Induction Cooktop,Prestige,Home,Kitchen Appliances,2000W induction cooktop with touch panel preset menus auto off function push button interface and sleek design,2299,4.1,22000
+198,Havells Cista 1.7L Kettle,Havells,Home,Kitchen Appliances,1.7 litre electric kettle with 1500W heating auto off dry boil protection 360 degree cordless base and concealed element,1099,4.3,28000
+199,Bosch Genie Toaster,Bosch,Home,Kitchen Appliances,Pop up toaster with 2 slices 6 browning levels defrost reheat cancel function and wide slots for thick bread,2499,4.3,12000
+200,Hindware Smart Appliances Chimney,Hindware,Home,Kitchen Appliances,60cm kitchen chimney with 1350 m3 per hour suction oil collector filterless technology baffle filter and auto clean function,9999,4.2,6800
+201,IKEA KALLAX Shelf Unit,IKEA,Home,Furniture,Versatile shelf unit with 4 compartments can be used as room divider bookshelf or storage unit in multiple orientations,4999,4.4,8400
+202,Durian Apex Bookshelf,Durian,Home,Furniture,5 shelf wooden bookcase with particle board solid built adjustable shelves and suitable for books and decorative items,6999,4.1,4200
+203,Nilkamal Plastic Chair,Nilkamal,Home,Furniture,Durable plastic chair with armrests stackable design UV resistant material and suitable for indoor outdoor use,899,4.0,24000
+204,Godrej Interio Study Table,Godrej,Home,Furniture,Compact study table with drawer keyboard tray particle board top sturdy legs and suitable for home office use,5999,4.2,6800
+205,Urban Ladder Coffee Table,Urban Ladder,Home,Furniture,Solid wood coffee table with lower shelf walnut finish sturdy legs and contemporary minimalist living room design,12999,4.4,2800
+206,Bombay Dyeing Bedsheet,Bombay Dyeing,Home,Bedding,Double bed cotton bedsheet with 2 pillow covers reactive print easy wash fade resistant fabric and 144 thread count,899,4.1,32000
+207,D Decor Curtains,D Decor,Home,Bedding,Set of 2 blackout curtains with rod pocket thermal insulation UV protection noise reducing and available in multiple sizes,1999,4.2,16000
+208,Story Home Microfiber Comforter,Story Home,Home,Bedding,Double bed comforter with microfiber fill reversible design machine washable all season weight and soft touch fabric,1499,4.0,22000
+209,Spaces Atrium Towel Set,Spaces,Home,Bedding,Set of 4 cotton bath towels with 380 GSM quick dry technology soft texture colour fast and good absorbency,999,4.2,18000
+210,Milton Thermosteel 1L,Milton,Home,Kitchen,Stainless steel vacuum flask with double wall insulation keeps hot 18 hours cold 24 hours leak proof and easy clean,999,4.4,28000
+211,Cello Opalware Dinner Set,Cello,Home,Kitchen,18 piece opalware dinner set with 6 plates 6 bowls 6 cups microwave safe dishwasher safe scratch resistant,2499,4.3,14000
+212,Borosil Glass Bowl Set,Borosil,Home,Kitchen,Set of 6 borosilicate glass bowls microwave safe oven safe dishwasher safe and durable for everyday kitchen use,1499,4.4,16000
+213,Prestige Clip on Tiffin Box,Prestige,Home,Kitchen,3 tier stainless steel tiffin box with clip lock lids spill proof sturdy handle and suitable for school and office,799,4.2,22000
+214,Signoraware Square Lunch Box,Signoraware,Home,Kitchen,Square polypropylene lunch box BPA free microwave safe dishwasher safe and set of 3 nested containers,649,4.1,18000
+215,Atomic Habits James Clear,James Clear,Books,Self Help,Bestselling book on building good habits breaking bad ones and mastering tiny daily improvements for remarkable results,499,4.8,142000
+216,Rich Dad Poor Dad,Robert Kiyosaki,Books,Finance,Classic personal finance book teaching difference between assets and liabilities and how rich people think about money,399,4.6,98000
+217,The Alchemist,Paulo Coelho,Books,Fiction,Inspiring philosophical novel about following your personal legend pursuing dreams and listening to your heart,299,4.7,124000
+218,Wings of Fire,APJ Abdul Kalam,Books,Biography,Autobiography of former Indian President Dr APJ Abdul Kalam covering his life journey scientific achievements and inspirations,299,4.8,88000
+219,Zero to One,Peter Thiel,Books,Business,Startup guide by PayPal founder on building companies that create new things and thinking from zero to one,499,4.5,42000
+220,Deep Work,Cal Newport,Books,Productivity,Guide to focused professional activity in distracted world explaining rules for focused success in a knowledge economy,449,4.6,38000
+221,Think and Grow Rich,Napoleon Hill,Books,Self Help,Classic success book with principles of personal achievement wealth building and developing a winning mindset,299,4.5,68000
+222,The Psychology of Money,Morgan Housel,Books,Finance,Modern finance book exploring how people think about money make financial decisions and build long term wealth,449,4.7,86000
+223,Ikigai,Hector Garcia,Books,Self Help,Japanese concept book about finding purpose and meaning in life through the intersection of passion mission and vocation,299,4.5,74000
+224,Can't Hurt Me,David Goggins,Books,Biography,Motivational memoir by Navy SEAL about overcoming adversity mastering the mind and pushing past physical and mental limits,499,4.7,52000
+225,Classmate 5 Subject Notebook,Classmate,Books,Stationery,200 page 5 subject spiral notebook with ruled pages hard cover index tabs and smooth writing surface,199,4.3,42000
+226,Classmate Interleaf Notebook,Classmate,Books,Stationery,200 page interleaved notebook with alternate blank and ruled pages hard cover and good quality paper for notes,149,4.2,36000
+227,Camlin Geometry Box,Camlin,Books,Stationery,Complete geometry instrument set with compass divider set square protractor scale pencil and eraser in metal box,249,4.2,28000
+228,Staedtler Mars Pencils,Staedtler,Books,Stationery,Set of 12 HB graphite pencils with hexagonal shape smooth writing break resistant core and latex free eraser,199,4.4,22000
+229,Faber Castell Color Pencils,Faber Castell,Books,Stationery,Set of 48 color pencils with soft core break resistant high pigmentation and triangular ergonomic shape for children,699,4.5,18000
+230,Cello Technotip Pens,Cello,Books,Stationery,Pack of 20 ballpoint pens with smooth flowing ink comfortable grip smudge resistant and consistent writing quality,149,4.1,48000
+231,Luxor Pilot Gel Pen,Luxor,Books,Stationery,Smooth gel ink pen with 0.5mm tip comfortable rubber grip refillable and ideal for everyday writing and exams,49,4.3,64000
+232,Post-it Super Sticky Notes,3M,Books,Stationery,Pack of 90 super sticky notes with stronger adhesive for sticking on various surfaces 3x3 inch size and bright colors,299,4.4,22000
+233,Scotch Transparent Tape,3M,Books,Stationery,Invisible tape that blends with paper clear finish resists yellowing 19mm width and suitable for mending wrapping,149,4.3,38000
+234,Apsara Non-Dust Eraser,Apsara,Books,Stationery,Soft eraser with non-dust technology clean erasing no smudging and comes in pack of 6 for school and office use,69,4.2,52000
+235,Tata Salt 1kg,Tata,Food,Staples,Iodized vacuum evaporated salt with consistent fine grain naturally free flowing clean white color and 100 percent pure salt,28,4.5,86000
+236,Fortune Refined Oil 5L,Fortune,Food,Staples,Refined soybean oil with light color neutral taste good for all Indian cooking methods including frying tempering and baking,680,4.3,42000
+237,Aashirvaad Atta 10kg,Aashirvaad,Food,Staples,Whole wheat atta with superior taste better nutrition from entire wheat grain and ideal for making soft rotis and chapattis,540,4.5,68000
+238,India Gate Basmati Rice 5kg,India Gate,Food,Staples,Premium extra long grain basmati rice with aged grain aromatic fragrance fluffy texture and suitable for biryani and pulao,699,4.6,52000
+239,Tata Tea Gold 500g,Tata,Food,Beverages,Premium blended tea with natural leaf tea particles strong flavor good aroma and consistent cup quality for daily brewing,299,4.5,74000
+240,Nescafe Classic 200g,Nestle,Food,Beverages,Instant coffee with rich aroma pure roasted coffee beans 100 percent coffee no additives and consistent taste every cup,599,4.5,88000
+241,Bru Instant Coffee 200g,Bru,Food,Beverages,Popular Indian coffee blend with chicory smooth taste good aroma and easy dissolving granules for hot cold preparation,449,4.3,62000
+242,Red Label Tea 1kg,Brooke Bond,Food,Beverages,Strong tea blend with bold flavor good liquor color suitable for making masala chai and daily morning tea ritual,499,4.4,58000
+243,Amul Butter 500g,Amul,Food,Dairy,Pasteurized table butter with natural milk fat good spreadability rich creamy taste and suitable for cooking and spreading,279,4.6,92000
+244,Amul Cheese Slices 750g,Amul,Food,Dairy,Processed cheese slices individually wrapped mild creamy taste melts well and suitable for sandwiches burgers and cooking,399,4.4,68000
+245,Mother Dairy Curd 400g,Mother Dairy,Food,Dairy,Fresh set curd with natural probiotic cultures mild sour taste thick consistency and suitable for daily consumption,55,4.3,48000
+246,Britannia NutriChoice Digestive,Britannia,Food,Snacks,Whole wheat digestive biscuits with high fiber real wheat content no maida healthy snacking option and mild sweet taste,75,4.3,52000
+247,Parle-G Original Glucose,Parle,Food,Snacks,Classic glucose biscuits with mild sweet taste crispy texture simple ingredients good with tea and iconic affordable snack,10,4.5,120000
+248,Lay's American Style Cream Onion,Lay's,Food,Snacks,Crispy potato chips with creamy onion seasoning light texture and irresistible tangy flavor perfect party snack,20,4.3,88000
+249,Maggi 2 Minute Noodles 12 Pack,Nestle,Food,Snacks,Pack of 12 Maggi instant noodles with classic masala flavour tastemaker easy to cook in 2 minutes student favourite,168,4.4,142000
+250,Haldirams Aloo Bhujia 400g,Haldirams,Food,Snacks,Crispy spiced potato noodles snack with authentic recipe real spices thin crunch and popular tea time snack,149,4.4,68000
+251,Sunfeast Dark Fantasy Choco Fills,Sunfeast,Food,Snacks,Chocolate filled cookies with rich cocoa filling crispy outer biscuit and indulgent chocolate taste for dessert lovers,55,4.3,74000
+252,Real Activ Apple Juice 1L,Dabur,Food,Beverages,100 percent fruit juice with no added sugar natural apple taste vitamin C and available in convenient Tetra Pak,120,4.1,28000
+253,Paper Boat Aam Panna 250ml,Paper Boat,Food,Beverages,Traditional Indian raw mango drink with natural spices real aam pulp authentic summer recipe refreshing taste,30,4.3,38000
+254,Epigamia Greek Yogurt 400g,Epigamia,Food,Dairy,Thick creamy Greek yogurt with high protein natural ingredients no artificial flavours and available in plain and mango flavor,120,4.2,22000
+255,Decathlon Kipsta Football,Decathlon,Sports,Ball Sports,Size 5 football with durable PVC cover machine stitched panels 32 panel construction suitable for recreational play,699,4.1,18000
+256,Cosco Hi-Power Cricket Bat,Cosco,Sports,Cricket,English willow cricket bat with short handle full size blade medium weight and suitable for leather ball cricket,1499,4.0,12000
+257,SG Tournament Cricket Ball,SG,Sports,Cricket,Four piece cricket ball with alum tanned leather hand stitched seam tournament quality and suitable for turf practice,499,4.2,22000
+258,Yonex Muscle Power 29,Yonex,Sports,Badminton,Beginner to intermediate badminton racket with Isometric frame head light balance durable nylon string and full cover,1299,4.2,16000
+259,Decathlon Perfly Shuttles,Decathlon,Sports,Badminton,Pack of 6 feather shuttles with good flight stability suitable for indoor outdoor play and recreational badminton,599,4.0,24000
+260,Nivia Street 2.0 Basketball,Nivia,Sports,Ball Sports,Size 7 basketball with durable rubber cover good grip suitable for outdoor street basketball and recreational play,899,4.0,8400
+261,Boldfit Resistance Bands Set,Boldfit,Sports,Fitness,Set of 5 latex resistance bands with different resistance levels carry bag exercise guide and suitable for home workouts,599,4.3,28000
+262,Lifelong Yoga Mat,Lifelong,Sports,Fitness,6mm thick yoga mat with anti-slip texture moisture resistant surface carrying strap and suitable for yoga stretching,999,4.1,32000
+263,Boldfit Skipping Rope,Boldfit,Sports,Fitness,Adjustable speed skipping rope with ball bearing handles PVC rope comfortable grip and suitable for cardio workouts,299,4.2,42000
+264,Dumbbell Set 20kg,Amazon Basics,Sports,Fitness,Adjustable dumbbell set with 20kg total weight rubber coated plates chrome bar and suitable for home strength training,1999,4.2,18000
+265,Lifelong Gym Gloves,Lifelong,Sports,Fitness,Workout gloves with wrist support padding good grip suitable for weightlifting pull ups and gym exercises,499,4.1,24000
+266,Nivia Carbonite Web Football Boots,Nivia,Sports,Football,Football shoes with synthetic upper stud outsole ankle support lace up closure and suitable for grass turf football,1299,3.9,8400
+267,Wildcraft 30L Backpack,Wildcraft,Sports,Outdoor,30 litre daypack with multiple compartments padded shoulder straps laptop sleeve rain cover and durable nylon fabric,2499,4.2,14000
+268,Quechua 10L Hiking Pack,Quechua,Sports,Outdoor,Compact 10 litre hiking backpack with ventilated back panel hip belt water bottle pockets and lightweight design,1299,4.3,12000
+269,Puma Training Shoes,Puma,Sports,Shoes,Lightweight training shoes with synthetic upper rubber outsole cushioned insole and suitable for gym workouts,2499,4.0,18000
+270,Asics Gel-Nimbus 25,Asics,Sports,Shoes,Premium running shoes with Gel cushioning system FF Blast midsole engineered mesh upper and designed for long distance comfort,13995,4.6,4200
